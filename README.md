@@ -1,15 +1,10 @@
-# 🏃‍♂️ Bitcoin Run!
+# Bitcoin Run! → BITCOIN RUN
 
-中央銀行のインフレから逃げ切り、Satsを集めて走り続けるエンドレスランゲームです。
+**このゲームは「ビットコインのおもちゃばこ」に引っ越して、3D になりました。**
+👉 https://satoshi-catcher.pages.dev/run/
 
-## 📝 概要
-法定通貨の価値下落（インフレ）や様々な規制の障害物を飛び越え、ステージ上のSatsを回収しながらどこまでも走り続けるアクションゲームです。
+**This game has moved to the Bitcoin Toybox and is now 3D:** https://satoshi-catcher.pages.dev/run/
 
-## 🚀 特徴
-- 💸 インフレを避け、ハードマネーを集めるという直感的なゲームデザイン
-- 🎮 レトロで軽快な操作性（PC・スマホのブラウザ対応）
-- 🏆 シンプルながら熱中できるハイスコアシステム
-
-## ⚡ Value for Value
-インフレを回避してたくさんのSatsを集められましたか？ゲームが面白かったら、本物のSatsで応援をお願いします。
-- Lightning Address: brashridge65@walletofsatoshi.com
+- このリポジトリの `index.html` は、新しい場所へ案内するだけのページです（GitHub Pages で開くと、自動で移動します）。前のゲームのコードは、git の履歴に残っています。
+- 新しいゲームのソース：https://github.com/CK121212195/Satoshi-Catcher （`run/`）
+- 投げ銭の受け取り先（Lightning Address）：`kotokoto@walletofsatoshi.com`
